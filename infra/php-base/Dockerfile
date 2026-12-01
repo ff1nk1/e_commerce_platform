@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Shared base for all Laravel microservices: php-fpm + nginx (+ CLI for workers).
 # Optional Debian mirror: docker compose build --build-arg DEBIAN_MIRROR=mirror.yandex.ru php-base
-FROM php:8.5-fpm-bookworm
+FROM php:8.6-fpm-bookworm
 
 ARG DEBIAN_MIRROR=
 
